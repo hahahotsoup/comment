@@ -1,0 +1,967 @@
+<?xml version="1.0"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>高中笔记 - 新页面 [zh-cn]</title>
+		<link>https://classnote.top/note/%E7%89%B9%E6%AE%8A:%E6%9C%80%E6%96%B0%E9%A1%B5%E9%9D%A2</link>
+		<description>来自高中笔记</description>
+		<language>zh-Hans-CN</language>
+		<generator>MediaWiki 1.45.0-alpha</generator>
+		<lastBuildDate>Sun, 24 Aug 2025 09:21:56 GMT</lastBuildDate>
+		<item>
+			<title>光合作用</title>
+			<link>https://classnote.top/note/%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8</guid>
+			<description>&lt;p&gt;MM 喵了个：​/* 光反应阶段 */  标准化&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;绿色植物利用光能，将 &amp;lt;chem&amp;gt;CO2&amp;lt;/chem&amp;gt; 和 &amp;lt;chem&amp;gt;H2O&amp;lt;/chem&amp;gt; 合成有机物并释放 &amp;lt;chem&amp;gt;O2&amp;lt;/chem&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+== 反应式 ==&lt;br /&gt;
+总反应式：&lt;br /&gt;
+* &amp;lt;chem&amp;gt;CO2 + H2O \xrightarrow[\text{叶绿体}]{\text{光能}} (CH2O) + O2&amp;lt;/chem&amp;gt;&lt;br /&gt;
+=== 光反应阶段 ===&lt;br /&gt;
+* &amp;lt;chem&amp;gt;H2O \xrightarrow{\text{光能}} O2 + H+ + 2e-&amp;lt;/chem&amp;gt;&lt;br /&gt;
+* &amp;lt;chem&amp;gt;NADP+ + H+ + 2e- \xrightarrow{\text{酶}} NADPH&amp;lt;/chem&amp;gt;&lt;br /&gt;
+* &amp;lt;chem&amp;gt;ADP + Pi \xrightarrow[\text{光能}]{\text{酶}} ATP&amp;lt;/chem&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 暗反应阶段 ==&lt;br /&gt;
+* &amp;lt;chem&amp;gt;CO2&amp;lt;/chem&amp;gt; 的固定：&lt;br /&gt;
+** &amp;lt;chem&amp;gt;CO2 + C5 \xrightarrow{\text{酶}} 2C3&amp;lt;/chem&amp;gt;&lt;br /&gt;
+* &amp;lt;chem&amp;gt;C3&amp;lt;/chem&amp;gt; 的还原：&lt;br /&gt;
+** &amp;lt;chem&amp;gt;2C3 \xrightarrow[\text{酶}]{\text{NADPH ATP}} (CH2O) + C5&amp;lt;/chem&amp;gt;&lt;br /&gt;
+[[分类:生物学]]&lt;/div&gt;</description>
+			<pubDate>Sun, 17 Aug 2025 07:01:08 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8</comments>
+		</item>
+		<item>
+			<title>细胞呼吸</title>
+			<link>https://classnote.top/note/%E7%BB%86%E8%83%9E%E5%91%BC%E5%90%B8</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E7%BB%86%E8%83%9E%E5%91%BC%E5%90%B8</guid>
+			<description>&lt;p&gt;MM 喵了个：​MM 喵了个移动页面细胞呼吸至呼吸作用，覆盖重定向&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;&amp;#039;&amp;#039;&amp;#039;细胞呼吸&amp;#039;&amp;#039;&amp;#039;是细胞内有机物（如葡萄糖）在酶的作用下&amp;#039;&amp;#039;&amp;#039;氧化分解&amp;#039;&amp;#039;&amp;#039;，释放能量并生成 &amp;lt;chem&amp;gt;\rm{ATP}&amp;lt;/chem&amp;gt; 的过程。其本质是&amp;#039;&amp;#039;&amp;#039;能量转换&amp;#039;&amp;#039;&amp;#039;（化学能 → &amp;lt;chem&amp;gt;\rm{ATP}&amp;lt;/chem&amp;gt; + 热能）。  &lt;br /&gt;
+&lt;br /&gt;
+== 有氧呼吸==&lt;br /&gt;
+=== 第一阶段 ===&lt;br /&gt;
+位于细胞质基质：&lt;br /&gt;
+* &amp;lt;chem&amp;gt;C6H12O6 \xrightarrow{\text{酶}} 2C3H4O3\text{（丙酮酸）} + 4[H] + \text{少量能量}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：不需氧气。&lt;br /&gt;
+&lt;br /&gt;
+=== 第二阶段 ===&lt;br /&gt;
+位于线粒体基质：&lt;br /&gt;
+* &amp;lt;chem&amp;gt;2C3H4O3 + 6H2O \xrightarrow{\text{酶}} 20[H] + 6CO2 + \text{少量能量}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 第三阶段 ===&lt;br /&gt;
+位于线粒体内膜：&lt;br /&gt;
+* &amp;lt;chem&amp;gt;24[H] + 6O2 \xrightarrow{\text{酶}} 12H2O + \text{大量能量}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 总反应式 ===  &lt;br /&gt;
+&amp;lt;chem&amp;gt;C6H12O6 + 6O2 \xrightarrow{\text{酶}} 6CO2 + 6H2O + \text{能量}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 无氧呼吸==&lt;br /&gt;
+在缺氧条件下，&amp;#039;&amp;#039;&amp;#039;丙酮酸在细胞质基质中还原&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+=== 第一阶段 ===&lt;br /&gt;
+* 位于细胞质基质：&lt;br /&gt;
+* &amp;lt;chem&amp;gt;C6H12O6 \xrightarrow{\text{酶}} 2C3H4O3 \text{丙酮酸} + 4[H] + \text{少量能量}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+=== 生成酒精 ===&lt;br /&gt;
+&amp;lt;chem&amp;gt;2C3H4O3 + 4[H] \xrightarrow{\text{酶}} 2C2H5OH + 2CO2 + \text{少量能量}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;实例&amp;#039;&amp;#039;&amp;#039;：酵母菌、植物缺氧根部&lt;br /&gt;
+&lt;br /&gt;
+=== 生成乳酸 ===&lt;br /&gt;
+&amp;lt;chem&amp;gt;2C3H4O3 + 4[H] \xrightarrow{\text{酶}} 2C3H6O3 \text{（乳酸）}&amp;lt;/chem&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;实例&amp;#039;&amp;#039;&amp;#039;：动物骨骼肌、乳酸菌&lt;br /&gt;
+&lt;br /&gt;
+== 能量分析 ==&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;效率&amp;#039;&amp;#039;&amp;#039;：约40%转化为&amp;lt;chem&amp;gt;\rm{ATP}&amp;lt;/chem&amp;gt;，60%以热能散失&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;ATP用途&amp;#039;&amp;#039;&amp;#039;：直接供能（肌肉收缩、物质合成、主动运输等）&lt;br /&gt;
+&lt;br /&gt;
+== 核心对比 ==&lt;br /&gt;
+{| class=&amp;quot;wikitable&amp;quot;&lt;br /&gt;
+|-&lt;br /&gt;
+! 特征&lt;br /&gt;
+! &amp;#039;&amp;#039;&amp;#039;有氧呼吸&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+! &amp;#039;&amp;#039;&amp;#039;无氧呼吸&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+|-&lt;br /&gt;
+| 氧气需求&lt;br /&gt;
+| 必需&lt;br /&gt;
+| 不需&lt;br /&gt;
+|-&lt;br /&gt;
+| 终产物&lt;br /&gt;
+| &amp;lt;chem&amp;gt;CO2 + H2O&amp;lt;/chem&amp;gt;&lt;br /&gt;
+| &amp;lt;chem&amp;gt;C2H5OH + CO2&amp;lt;/chem&amp;gt; 或 &amp;lt;chem&amp;gt;C3H6O3&amp;lt;/chem&amp;gt;&lt;br /&gt;
+|-&lt;br /&gt;
+| 能量效率&lt;br /&gt;
+| &amp;lt;math&amp;gt;30-32\ \text{ATP/葡萄糖}&amp;lt;/math&amp;gt;&lt;br /&gt;
+| &amp;lt;math&amp;gt;2\ \text{ATP/葡萄糖}&amp;lt;/math&amp;gt;&lt;br /&gt;
+|-&lt;br /&gt;
+| 发生场所&lt;br /&gt;
+| 细胞质基质 + 线粒体&lt;br /&gt;
+| 细胞质基质&lt;br /&gt;
+|}&lt;br /&gt;
+&lt;br /&gt;
+== 关键提示 ==  &lt;br /&gt;
+# 线粒体是&amp;#039;&amp;#039;&amp;#039;真核细胞&amp;#039;&amp;#039;&amp;#039;有氧呼吸主要场所；&lt;br /&gt;
+# 无氧呼吸产能效率&amp;#039;&amp;#039;&amp;#039;不足有氧呼吸的7%&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+# 人体细胞无氧呼吸仅产生&amp;#039;&amp;#039;&amp;#039;乳酸&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+# &amp;lt;chem&amp;gt;[H]&amp;lt;/chem&amp;gt;（还原型辅酶 I，又称还原性氢）是&amp;#039;&amp;#039;&amp;#039;电子载体&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+[[分类:生物学]]&lt;/div&gt;</description>
+			<pubDate>Fri, 15 Aug 2025 02:03:50 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E7%BB%86%E8%83%9E%E5%91%BC%E5%90%B8</comments>
+		</item>
+		<item>
+			<title>细胞膜</title>
+			<link>https://classnote.top/note/%E7%BB%86%E8%83%9E%E8%86%9C</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E7%BB%86%E8%83%9E%E8%86%9C</guid>
+			<description>&lt;p&gt;MM 喵了个：​&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;&amp;#039;&amp;#039;&amp;#039;细胞膜&amp;#039;&amp;#039;&amp;#039;是细胞的边界，也叫&amp;#039;&amp;#039;&amp;#039;质膜&amp;#039;&amp;#039;&amp;#039;。&amp;#039;&amp;#039;&amp;#039;细胞膜具有流动性&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+== 功能 ==&lt;br /&gt;
+&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;细胞与外界环境分隔开&amp;#039;&amp;#039;&amp;#039;，保障细胞内部环境的相对稳定。&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;控制物质进出细胞&amp;#039;&amp;#039;&amp;#039;，控制外界物质进入和内部物质排出。&lt;br /&gt;
+* 控制作用相对，一些有害物质也可能进入细胞，病毒、细菌也能侵入细胞，使生物体患病。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;进行细胞间的信息交流&amp;#039;&amp;#039;&amp;#039;（参见[[细胞 #信息交流|信息交流]]）。细胞间的信息交流多种多样。&lt;br /&gt;
+&lt;br /&gt;
+细胞膜的功能是由它的成分和结构决定的。&lt;br /&gt;
+&lt;br /&gt;
+== 结构与成分 ==&lt;br /&gt;
+=== 主要成分 ===&lt;br /&gt;
+* &amp;lt;math&amp;gt;50\%&amp;lt;/math&amp;gt; 脂质；&lt;br /&gt;
+* &amp;lt;math&amp;gt;40\%&amp;lt;/math&amp;gt; 蛋白质。&lt;br /&gt;
+&lt;br /&gt;
+除此之外还有 &amp;lt;math&amp;gt;2\% \sim 10\%&amp;lt;/math&amp;gt; 的糖类。&lt;br /&gt;
+&lt;br /&gt;
+=== 主要结构 ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;流动镶嵌模型&amp;#039;&amp;#039;&amp;#039;认为，细胞膜主要是由磷脂分子和蛋白质分子构成的。&lt;br /&gt;
+&lt;br /&gt;
+磷脂双分子层是膜的基本支架，内部是疏水端，水溶性粒子不能自由通过，具有屏障作用。&lt;br /&gt;
+&lt;br /&gt;
+== 物质跨膜运输 ==&lt;br /&gt;
+== 被动运输 ==&lt;br /&gt;
+物质&amp;#039;&amp;#039;&amp;#039;顺浓度梯度&amp;#039;&amp;#039;&amp;#039;（从高浓度→低浓度）运输，&amp;#039;&amp;#039;&amp;#039;不消耗能量&amp;#039;&amp;#039;&amp;#039;（ATP）。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 无需细胞代谢供能&lt;br /&gt;
+** 依赖浓度差或电化学势能&lt;br /&gt;
+** 包括自由扩散和易化扩散&lt;br /&gt;
+=== 自由扩散 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;原理&amp;#039;&amp;#039;&amp;#039;：小分子物质直接穿过磷脂双分子层&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;影响因素&amp;#039;&amp;#039;&amp;#039;：浓度差、分子大小、脂溶性（如 &amp;lt;chem&amp;gt;O2&amp;lt;/chem&amp;gt;、&amp;lt;chem&amp;gt;CO2&amp;lt;/chem&amp;gt;、甘油）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;示例&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** &amp;lt;chem&amp;gt;O2&amp;lt;/chem&amp;gt; 进入细胞&lt;br /&gt;
+** &amp;lt;chem&amp;gt;CO2&amp;lt;/chem&amp;gt; 排出细胞&lt;br /&gt;
+** 脂溶性维生素（维生素A、D、E、K）&lt;br /&gt;
+=== 协助扩散 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;原理&amp;#039;&amp;#039;&amp;#039;：借助膜上的&amp;#039;&amp;#039;&amp;#039;转运蛋白&amp;#039;&amp;#039;&amp;#039;（通道蛋白/载体蛋白）运输&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 具有&amp;#039;&amp;#039;&amp;#039;特异性&amp;#039;&amp;#039;&amp;#039;（特定蛋白运输特定物质）&lt;br /&gt;
+** 存在&amp;#039;&amp;#039;&amp;#039;饱和现象&amp;#039;&amp;#039;&amp;#039;（运输速率有上限）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;示例&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 葡萄糖进入红细胞（载体蛋白）&lt;br /&gt;
+** 水通道（水孔蛋白）运输水分子&lt;br /&gt;
+** &amp;lt;chem&amp;gt;K+&amp;lt;/chem&amp;gt; 通道（通道蛋白）&lt;br /&gt;
+&lt;br /&gt;
+== 主动运输 ==&lt;br /&gt;
+物质&amp;#039;&amp;#039;&amp;#039;逆浓度梯度&amp;#039;&amp;#039;&amp;#039;（从低浓度→高浓度）运输，&amp;#039;&amp;#039;&amp;#039;消耗能量&amp;#039;&amp;#039;&amp;#039;（ATP）。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 需要细胞代谢供能（ATP水解供能）&lt;br /&gt;
+** 依赖膜上的&amp;#039;&amp;#039;&amp;#039;载体蛋白&amp;#039;&amp;#039;&amp;#039;（如泵蛋白）&lt;br /&gt;
+** 维持细胞内环境稳定（如离子浓度）&lt;br /&gt;
+== 关系图 ==&lt;br /&gt;
+{| class=&amp;quot;wikitable&amp;quot; style=&amp;quot;text-align:center&amp;quot;&lt;br /&gt;
+|-&lt;br /&gt;
+! 特征&lt;br /&gt;
+! 被动运输&lt;br /&gt;
+! 主动运输&lt;br /&gt;
+|-&lt;br /&gt;
+| &amp;#039;&amp;#039;&amp;#039;能量消耗&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+| 否&lt;br /&gt;
+| 是（ATP）&lt;br /&gt;
+|-&lt;br /&gt;
+| &amp;#039;&amp;#039;&amp;#039;浓度梯度方向&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+| 顺浓度梯度&lt;br /&gt;
+| 逆浓度梯度&lt;br /&gt;
+|-&lt;br /&gt;
+| &amp;#039;&amp;#039;&amp;#039;是否需要蛋白&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+| 仅协助扩散需要&lt;br /&gt;
+| 必需载体蛋白&lt;br /&gt;
+|-&lt;br /&gt;
+| &amp;#039;&amp;#039;&amp;#039;饱和现象&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+| 仅协助扩散有&lt;br /&gt;
+| 有&lt;br /&gt;
+|-&lt;br /&gt;
+| &amp;#039;&amp;#039;&amp;#039;实例&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+| &amp;lt;chem&amp;gt;O2&amp;lt;/chem&amp;gt;、&amp;lt;chem&amp;gt;CO2&amp;lt;/chem&amp;gt; 扩散&amp;lt;br&amp;gt;葡萄糖进入红细胞&lt;br /&gt;
+| 钠钾泵&amp;lt;br&amp;gt;根细胞吸收矿质元素&lt;br /&gt;
+|}&lt;br /&gt;
+&lt;br /&gt;
+== 特殊运输方式 ==&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;胞吞作用&amp;#039;&amp;#039;&amp;#039;：大分子物质通过膜包裹形成囊泡进入细胞（如巨噬细胞吞噬细菌）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;胞吐作用&amp;#039;&amp;#039;&amp;#039;：细胞内的囊泡与膜融合释放物质（如胰岛细胞分泌胰岛素）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;注&amp;#039;&amp;#039;&amp;#039;：胞吞/胞吐消耗能量，属于广义主动运输，但&amp;#039;&amp;#039;&amp;#039;不通过膜蛋白&amp;#039;&amp;#039;&amp;#039;直接运输。&lt;br /&gt;
+&lt;br /&gt;
+[[分类:生物学]]&lt;/div&gt;</description>
+			<pubDate>Thu, 14 Aug 2025 12:44:40 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E7%BB%86%E8%83%9E%E8%86%9C</comments>
+		</item>
+		<item>
+			<title>核酸</title>
+			<link>https://classnote.top/note/%E6%A0%B8%E9%85%B8</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E6%A0%B8%E9%85%B8</guid>
+			<description>&lt;p&gt;MM 喵了个：​补充内容&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;&amp;#039;&amp;#039;&amp;#039;核酸&amp;#039;&amp;#039;&amp;#039;是生物体内携带&amp;#039;&amp;#039;&amp;#039;遗传信息&amp;#039;&amp;#039;&amp;#039;的大分子物质，是生命的最基本物质之一。根据所含五碳糖的不同，主要分为&amp;#039;&amp;#039;&amp;#039;脱氧核糖核酸 (DNA)&amp;#039;&amp;#039;&amp;#039; 和 &amp;#039;&amp;#039;&amp;#039;核糖核酸 (RNA)&amp;#039;&amp;#039;&amp;#039; 两大类。&lt;br /&gt;
+&lt;br /&gt;
+== 脱氧核糖核酸 ==&lt;br /&gt;
+简称 &amp;#039;&amp;#039;&amp;#039;DNA&amp;#039;&amp;#039;&amp;#039;，&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;主要分布&amp;#039;&amp;#039;&amp;#039;：主要存在于&amp;#039;&amp;#039;&amp;#039;细胞核&amp;#039;&amp;#039;&amp;#039;（染色体上），线粒体和叶绿体中也有少量。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;结构特点&amp;#039;&amp;#039;&amp;#039;：通常由&amp;#039;&amp;#039;&amp;#039;两条脱氧核苷酸链&amp;#039;&amp;#039;&amp;#039;组成，形成规则的双螺旋结构。两条链上的碱基通过&amp;#039;&amp;#039;&amp;#039;氢键&amp;#039;&amp;#039;&amp;#039;按&amp;#039;&amp;#039;&amp;#039;碱基互补配对原则&amp;#039;&amp;#039;&amp;#039;（A-T, C-G）连接。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;功能&amp;#039;&amp;#039;&amp;#039;：是生物体主要的&amp;#039;&amp;#039;&amp;#039;遗传物质&amp;#039;&amp;#039;&amp;#039;，负责储存、复制和传递遗传信息。&lt;br /&gt;
+&lt;br /&gt;
+== 核糖核酸 ==&lt;br /&gt;
+简称 &amp;#039;&amp;#039;&amp;#039;RNA&amp;#039;&amp;#039;&amp;#039;，&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;主要分布&amp;#039;&amp;#039;&amp;#039;：主要存在于&amp;#039;&amp;#039;&amp;#039;细胞质&amp;#039;&amp;#039;&amp;#039;中，细胞核内（主要在核仁）也有分布。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;结构特点&amp;#039;&amp;#039;&amp;#039;：通常由&amp;#039;&amp;#039;&amp;#039;一条核糖核苷酸链&amp;#039;&amp;#039;&amp;#039;组成，链可以折叠形成局部双链结构（如 tRNA 的三叶草结构）。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;功能&amp;#039;&amp;#039;&amp;#039;：根据功能主要分为三类：&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;信使 RNA (mRNA)&amp;#039;&amp;#039;&amp;#039;：携带 DNA 的遗传信息（密码子），作为蛋白质合成的模板。&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;转运 RNA (tRNA)&amp;#039;&amp;#039;&amp;#039;：识别 mRNA 上的密码子并转运相应的氨基酸到核糖体。&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;核糖体 RNA (rRNA)&amp;#039;&amp;#039;&amp;#039;：与蛋白质结合形成核糖体，是蛋白质合成的场所。&lt;br /&gt;
+&lt;br /&gt;
+=== 由 DNA 转录为 RNA ===&lt;br /&gt;
+以 DNA 的一条链为模板，按照碱基互补配对原则，合成 RNA。&lt;br /&gt;
+&lt;br /&gt;
+== 含氮碱基 ==&lt;br /&gt;
+脱氧核糖核酸和核糖核酸各含 4 种碱基，二者所含碱基种类有所不同。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;DNA 中的碱基&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;腺嘌呤 (A)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;鸟嘌呤 (G)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;胞嘧啶 (C)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;胸腺嘧啶 (T)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;RNA 中的碱基&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;腺嘌呤 (A)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;鸟嘌呤 (G)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;胞嘧啶 (C)&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;尿嘧啶 (U)&amp;#039;&amp;#039;&amp;#039;（取代了 DNA 中的 T）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;碱基分类&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;嘌呤&amp;#039;&amp;#039;&amp;#039;：腺嘌呤 (A)、鸟嘌呤 (G)（双环结构）&lt;br /&gt;
+** &amp;#039;&amp;#039;&amp;#039;嘧啶&amp;#039;&amp;#039;&amp;#039;：胞嘧啶 (C)、胸腺嘧啶 (T)、尿嘧啶 (U)（单环结构）&lt;br /&gt;
+&lt;br /&gt;
+== 核苷酸 ==&lt;br /&gt;
+* 核酸（DNA 和 RNA）是由许多&amp;#039;&amp;#039;&amp;#039;核苷酸&amp;#039;&amp;#039;&amp;#039;连接而成的长链（多聚核苷酸链）。&lt;br /&gt;
+* 一个核苷酸由三部分组成：&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;磷酸基团&amp;#039;&amp;#039;&amp;#039;（&amp;lt;math&amp;gt;\mathrm{-PO_4^{3-}}&amp;lt;/math&amp;gt;）&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;五碳糖&amp;#039;&amp;#039;&amp;#039;：在 DNA 中是&amp;#039;&amp;#039;&amp;#039;脱氧核糖&amp;#039;&amp;#039;&amp;#039;，在 RNA 中是&amp;#039;&amp;#039;&amp;#039;核糖&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;含氮碱基&amp;#039;&amp;#039;&amp;#039;：连接在五碳糖的 1&amp;#039; 碳原子上（见碱基列表）。&lt;br /&gt;
+* 核苷酸之间通过&amp;#039;&amp;#039;&amp;#039;磷酸二酯键&amp;#039;&amp;#039;&amp;#039;连接，即一个核苷酸的磷酸基团与下一个核苷酸的五碳糖的 3&amp;#039; 碳原子相连。&lt;br /&gt;
+&lt;br /&gt;
+[[分类:生物学]]&lt;/div&gt;</description>
+			<pubDate>Thu, 14 Aug 2025 11:59:23 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E6%A0%B8%E9%85%B8</comments>
+		</item>
+		<item>
+			<title>化合价</title>
+			<link>https://classnote.top/note/%E5%8C%96%E5%90%88%E4%BB%B7</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E5%8C%96%E5%90%88%E4%BB%B7</guid>
+			<description>&lt;p&gt;MM 喵了个：​&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;元素在化合物中表现出的电荷状态&lt;br /&gt;
+&lt;br /&gt;
+== 本质 ==&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;离子化合物&amp;#039;&amp;#039;&amp;#039;：化合价 = 原子得失电子数&lt;br /&gt;
+(得电子 → 负价；失电子 → 正价)&lt;br /&gt;
+* 例：&amp;lt;chem&amp;gt;NaCl&amp;lt;/chem&amp;gt; 中 &amp;lt;chem&amp;gt;Na^+&amp;lt;/chem&amp;gt; → &amp;lt;math&amp;gt;+1&amp;lt;/math&amp;gt;价，&amp;lt;chem&amp;gt;Cl^-&amp;lt;/chem&amp;gt; → &amp;lt;math&amp;gt;-1&amp;lt;/math&amp;gt; 价&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;共价化合物&amp;#039;&amp;#039;&amp;#039;：化合价 = 原子形成共用电子对的偏移倾向&lt;br /&gt;
+(电负性高者显负价，偏移电子对数即价态)&lt;br /&gt;
+* 例：&amp;lt;chem&amp;gt;H_2O&amp;lt;/chem&amp;gt;中 &amp;lt;chem&amp;gt;O&amp;lt;/chem&amp;gt; 电负性强 → &amp;lt;math&amp;gt;-2&amp;lt;/math&amp;gt; 价，&amp;lt;chem&amp;gt;H&amp;lt;/chem&amp;gt; → &amp;lt;math&amp;gt;+1&amp;lt;/math&amp;gt; 价&lt;br /&gt;
+&lt;br /&gt;
+== 口诀 ==&lt;br /&gt;
+* 一价钾钠氯氢银&lt;br /&gt;
+* 二价氧钙镁钡锌&lt;br /&gt;
+* 三价&lt;br /&gt;
+&lt;br /&gt;
+[[分类:化学]]&lt;/div&gt;</description>
+			<pubDate>Mon, 28 Jul 2025 03:32:26 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E5%8C%96%E5%90%88%E4%BB%B7</comments>
+		</item>
+		<item>
+			<title>曲线运动</title>
+			<link>https://classnote.top/note/%E6%9B%B2%E7%BA%BF%E8%BF%90%E5%8A%A8</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E6%9B%B2%E7%BA%BF%E8%BF%90%E5%8A%A8</guid>
+			<description>&lt;p&gt;MM 喵了个：​修正笔误&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;&amp;#039;&amp;#039;&amp;#039;曲线运动&amp;#039;&amp;#039;&amp;#039;指运动轨迹为曲线的运动，其核心特征是速度方向时刻变化，必有加速度。&lt;br /&gt;
+== 基本特征 ==&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;速度方向&amp;#039;&amp;#039;&amp;#039;：沿轨迹切线方向&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;加速度作用&amp;#039;&amp;#039;&amp;#039;：改变速度方向（法向加速度）和/或大小（切向加速度）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;产生条件&amp;#039;&amp;#039;&amp;#039;：合外力方向与速度方向不在同一直线上&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;运动分解&amp;#039;&amp;#039;&amp;#039;：可分解为两个正交直线运动（常用水平-竖直分解）&lt;br /&gt;
+&lt;br /&gt;
+== 分类体系 ==&lt;br /&gt;
+=== 抛体运动 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：只受重力作用，加速度恒定 &amp;lt;math&amp;gt;\vec{a} = \vec{g}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;实例&amp;#039;&amp;#039;&amp;#039;：投篮、炮弹、跳水&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;子类&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 平抛运动（初速度水平）&lt;br /&gt;
+** 斜抛运动（初速度倾斜）&lt;br /&gt;
+&lt;br /&gt;
+=== 圆周运动 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：轨迹为圆，法向加速度 &amp;lt;math&amp;gt;a_n \neq 0&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;实例&amp;#039;&amp;#039;&amp;#039;：旋转木马、卫星绕行、车轮转动&lt;br /&gt;
+&lt;br /&gt;
+=== 一般曲线运动 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;特点&amp;#039;&amp;#039;&amp;#039;：任意曲线轨迹，&amp;lt;math&amp;gt;a_n \neq 0, a_t \neq 0&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;实例&amp;#039;&amp;#039;&amp;#039;：过山车轨道、行星椭圆轨道&lt;br /&gt;
+&lt;br /&gt;
+== 抛体运动 ==&lt;br /&gt;
+=== 平抛运动 ===&lt;br /&gt;
+初速度水平，仅受重力：&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;运动方程&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;\begin{cases}x = v_0 t \\y = \frac{1}{2}gt^2 \end{cases}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;轨迹方程&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;y = \frac{g}{2v_0^2}x^2&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;瞬时速度&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;v = \sqrt{v_0^2 + (gt)^2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;重要结论&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 飞行时间：&amp;lt;math&amp;gt;t = \sqrt{\frac{2h}{g}}&amp;lt;/math&amp;gt;（仅由高度&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt;决定）&lt;br /&gt;
+** 水平射程：&amp;lt;math&amp;gt;s = v_0 \sqrt{\frac{2h}{g}}&amp;lt;/math&amp;gt;&lt;br /&gt;
+** 速度方向角：&amp;lt;math&amp;gt;\tan \theta = \frac{gt}{v_0}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 斜抛运动 ===&lt;br /&gt;
+初速度&amp;lt;math&amp;gt;v_0&amp;lt;/math&amp;gt;与水平成&amp;lt;math&amp;gt;\theta&amp;lt;/math&amp;gt;角：&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;运动方程&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;\begin{cases}x = v_0 \cos \theta \cdot t \\y = v_0 \sin \theta \cdot t - \frac{1}{2}gt^2\end{cases}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;轨迹方程&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;y = x \tan \theta - \frac{g}{2v_0^2 \cos^2 \theta}x^2&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;射高&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;H = \frac{(v_0 \sin \theta)^2}{2g}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;射程&amp;#039;&amp;#039;&amp;#039;&amp;lt;math&amp;gt;R = \frac{v_0^2 \sin 2\theta}{g}&amp;lt;/math&amp;gt;（当&amp;lt;math&amp;gt;\theta=45^\circ&amp;lt;/math&amp;gt;时最大）&lt;br /&gt;
+&lt;br /&gt;
+== 圆周运动详解 ==&lt;br /&gt;
+=== 基本物理量 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;线速度&amp;#039;&amp;#039;&amp;#039; &amp;lt;math&amp;gt;v&amp;lt;/math&amp;gt;：&amp;lt;math&amp;gt;v = \frac{2\pi r}{T} = \omega r&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;角速度&amp;#039;&amp;#039;&amp;#039; &amp;lt;math&amp;gt;\omega&amp;lt;/math&amp;gt;：&amp;lt;math&amp;gt;\omega = \frac{2\pi}{T} = 2\pi f&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;周期&amp;#039;&amp;#039;&amp;#039; &amp;lt;math&amp;gt;T&amp;lt;/math&amp;gt;：运动一周所需时间&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;频率&amp;#039;&amp;#039;&amp;#039; &amp;lt;math&amp;gt;f&amp;lt;/math&amp;gt;：&amp;lt;math&amp;gt;f = \frac{1}{T}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;转速&amp;#039;&amp;#039;&amp;#039; &amp;lt;math&amp;gt;n&amp;lt;/math&amp;gt;：&amp;lt;math&amp;gt;n = \frac{60}{T}&amp;lt;/math&amp;gt;（单位：r/min）&lt;br /&gt;
+&lt;br /&gt;
+=== 加速度分析 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;向心加速度&amp;#039;&amp;#039;&amp;#039;（法向）：&amp;lt;math&amp;gt;a_n = \frac{v^2}{r} = \omega^2 r = \frac{4\pi^2 r}{T^2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+** 方向：指向圆心&lt;br /&gt;
+** 作用：改变速度方向&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;切向加速度&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;a_t = \frac{dv}{dt} = r \frac{d\omega}{dt}&amp;lt;/math&amp;gt;&lt;br /&gt;
+** 方向：沿切线方向&lt;br /&gt;
+** 作用：改变速度大小&lt;br /&gt;
+&lt;br /&gt;
+=== 向心力 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;本质&amp;#039;&amp;#039;&amp;#039;：合外力在法向的分量&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;公式&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;F_n = m \frac{v^2}{r} = m \omega^2 r&amp;lt;/math&amp;gt;&lt;br /&gt;
+* **来源**：重力、弹力、摩擦力、电磁力等&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;临界条件&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 圆锥摆：&amp;lt;math&amp;gt;\omega_{min} = \sqrt{\frac{g}{l \cos \theta}}&amp;lt;/math&amp;gt;&lt;br /&gt;
+** 汽车过拱桥：最高点&amp;lt;math&amp;gt;v_{max} = \sqrt{gr}&amp;lt;/math&amp;gt;&lt;br /&gt;
+** 离心轨道：最高点&amp;lt;math&amp;gt;v_{min} = \sqrt{gr}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 一般曲线运动 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;曲率半径&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;\rho = \frac{[1 + (y&amp;#039;)^2]^{3/2}}{|y&amp;#039;&amp;#039;|}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;加速度分解&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;\vec{a} = a_t \vec{\tau} + a_n \vec{n} = \frac{dv}{dt} \vec{\tau} + \frac{v^2}{\rho} \vec{n}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 解题方法 ==&lt;br /&gt;
+=== 抛体运动 ===&lt;br /&gt;
+# 建立坐标系（水平x轴，竖直y轴）&lt;br /&gt;
+# 分解初速度：&amp;lt;math&amp;gt;v_{0x} = v_0 \cos \theta&amp;lt;/math&amp;gt;, &amp;lt;math&amp;gt;v_{0y} = v_0 \sin \theta&amp;lt;/math&amp;gt;&lt;br /&gt;
+# 列运动方程：&lt;br /&gt;
+# x方向：&amp;lt;math&amp;gt;a_x=0&amp;lt;/math&amp;gt;&lt;br /&gt;
+# y方向：&amp;lt;math&amp;gt;a_y=-g&amp;lt;/math&amp;gt;&lt;br /&gt;
+# 求特定条件（最高点、落地点等）&lt;br /&gt;
+&lt;br /&gt;
+=== 圆周运动三关键 ===&lt;br /&gt;
+# 确定圆心和半径&lt;br /&gt;
+# 受力分析求向心力&lt;br /&gt;
+# 列方程：&amp;lt;math&amp;gt;F_n = m \frac{v^2}{r}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 典型例题 ==&lt;br /&gt;
+=== 平抛与斜面结合 ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;问题&amp;#039;&amp;#039;&amp;#039;：从倾角37°的斜面顶端以10m/s平抛物体，落至斜面，求飞行时间（g=10m/s²）&amp;lt;br/&amp;gt;&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;解&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+* 位移关系：&amp;lt;math&amp;gt;\tan 37^\circ = \frac{y}{x} = \frac{0.5gt^2}{v_0 t}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;lt;math&amp;gt;0.75 = \frac{5t}{10} \implies t = 1.5\text{s}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 竖直圆周临界 ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;问题&amp;#039;&amp;#039;&amp;#039;：长0.5m轻杆一端固定小球，在竖直面做圆周运动，求最高点最小速度&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;解&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+* 杆模型特点：最高点速度可为零&lt;br /&gt;
+* &amp;lt;math&amp;gt;v_{min} = 0&amp;lt;/math&amp;gt;（杆提供支持力&amp;lt;math&amp;gt;F_N = mg&amp;lt;/math&amp;gt;）&lt;br /&gt;
+&lt;br /&gt;
+==== 例题3：斜抛最值 ====&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;问题&amp;#039;&amp;#039;&amp;#039;：以20m/s、30°斜抛，求离地15m高时的速度&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;解&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+# 轨迹方程：&amp;lt;math&amp;gt;15 = x \tan 30^\circ - \frac{10}{800 \cos^2 30^\circ}x^2&amp;lt;/math&amp;gt;&amp;lt;br/&amp;gt;&lt;br /&gt;
+# 解得&amp;lt;math&amp;gt;x \approx 23.1\text{m}&amp;lt;/math&amp;gt;&amp;lt;br/&amp;gt;&lt;br /&gt;
+# 速度分量：&lt;br /&gt;
+* &amp;lt;math&amp;gt;v_x = 10\sqrt{3} \text{m/s}&amp;lt;/math&amp;gt;&amp;lt;br/&amp;gt;&lt;br /&gt;
+* &amp;lt;math&amp;gt;v_y = \pm \sqrt{100 - 300} &amp;lt;/math&amp;gt;（实际有两解）&lt;br /&gt;
+&lt;br /&gt;
+=== 易错警示 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;速度分解错误&amp;#039;&amp;#039;&amp;#039;：沿绳/杆方向速度分量相等&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;临界条件混淆&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 绳模型：最高点&amp;lt;math&amp;gt;v_{min} = \sqrt{gr}&amp;lt;/math&amp;gt;&lt;br /&gt;
+** 杆模型：最高点&amp;lt;math&amp;gt;v_{min} = 0&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;参考系错误&amp;#039;&amp;#039;&amp;#039;：风中抛体需考虑牵连速度&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;矢量方向&amp;#039;&amp;#039;&amp;#039;：向心加速度恒指向圆心&lt;br /&gt;
+&lt;br /&gt;
+== 其他内容 ==&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;科里奥利力&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;F_c = 2m \vec{v} \times \vec{\omega}&amp;lt;/math&amp;gt;（解释北半球河流右岸冲刷）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;开普勒定律&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+** 轨道椭圆，太阳在焦点&lt;br /&gt;
+** 面积速度守恒：&amp;lt;math&amp;gt;\frac{dA}{dt} = \frac{1}{2} r^2 \omega&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;相对运动&amp;#039;&amp;#039;&amp;#039;：&amp;lt;math&amp;gt;\vec{v}_{绝对} = \vec{v}_{相对} + \vec{v}_{牵连}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+[[分类:力学]]&lt;/div&gt;</description>
+			<pubDate>Fri, 25 Jul 2025 10:00:37 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E6%9B%B2%E7%BA%BF%E8%BF%90%E5%8A%A8</comments>
+		</item>
+		<item>
+			<title>解三角形</title>
+			<link>https://classnote.top/note/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2</guid>
+			<description>&lt;p&gt;MM 喵了个：​&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;&amp;#039;&amp;#039;&amp;#039;解三角形&amp;#039;&amp;#039;&amp;#039;指已知三角形的部分边角元素，求解其余边角的过程。&lt;br /&gt;
+&lt;br /&gt;
+== 解三角形核心体系 ==&lt;br /&gt;
+=== 基本定理 ===&lt;br /&gt;
+（待补充）&lt;br /&gt;
+&lt;br /&gt;
+=== 万能公式（半角代换） ===&lt;br /&gt;
+用半角正切统一表示三角函数（适合含复杂角度的方程）：&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\begin{align}&lt;br /&gt;
+\text{正弦：} &amp;amp; \sin A = \dfrac{2\tan \frac{A}{2}}{1 + \tan^2 \frac{A}{2}} \\&lt;br /&gt;
+\text{余弦：} &amp;amp; \cos A = \dfrac{1 - \tan^2 \frac{A}{2}}{1 + \tan^2 \frac{A}{2}} \\&lt;br /&gt;
+\text{正切：} &amp;amp; \tan A = \dfrac{2\tan \frac{A}{2}}{1 - \tan^2 \frac{A}{2}}&lt;br /&gt;
+\end{align}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;例&amp;#039;&amp;#039;&amp;#039;：已知 &amp;lt;math&amp;gt;\tan \frac{A}{2} = \frac{1}{3}&amp;lt;/math&amp;gt;，求 &amp;lt;math&amp;gt;\cos A&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解：&amp;lt;math&amp;gt;\cos A = \dfrac{1 - \left( \frac{1}{3} \right)^2}{1 + \left( \frac{1}{3} \right)^2} = \dfrac{1 - 1/9}{1 + 1/9} = \dfrac{8/9}{10/9} = 0.8&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 射影定理与变形 ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;射影定理&amp;#039;&amp;#039;&amp;#039;（余弦定理的变形）：&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\begin{cases}&lt;br /&gt;
+a = b \cos C + c \cos B \\&lt;br /&gt;
+b = a \cos C + c \cos A \\&lt;br /&gt;
+c = a \cos B + b \cos A&lt;br /&gt;
+\end{cases}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;几何意义&amp;#039;&amp;#039;&amp;#039;：任意边等于邻边在其余边上的投影之和（如图&lt;br /&gt;
+（图片）&lt;br /&gt;
+&lt;br /&gt;
+== 题型分类与解法 ==&lt;br /&gt;
+=== 已知两角及一边（AAS/ASA） ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;步骤&amp;#039;&amp;#039;&amp;#039;:&lt;br /&gt;
+# 用 &amp;lt;math&amp;gt;A + B + C = 180^\circ&amp;lt;/math&amp;gt; 求第三角&lt;br /&gt;
+# 用正弦定理求另两边&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;例&amp;#039;&amp;#039;&amp;#039;: &amp;lt;math&amp;gt;B=30^\circ, C=45^\circ, b=4&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解：&amp;lt;math&amp;gt;A=180^\circ-30^\circ-45^\circ=105^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;a = \dfrac{4 \sin 105^\circ}{\sin 30^\circ} \approx 7.72&amp;lt;/math&amp;gt;,&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;c = \dfrac{4 \sin 45^\circ}{\sin 30^\circ} \approx 5.66&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 已知两边及夹角（SAS） ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;步骤&amp;#039;&amp;#039;&amp;#039;:&lt;br /&gt;
+# 用余弦定理求第三边&lt;br /&gt;
+# 用正弦定理求较小边对角&lt;br /&gt;
+# 求第三角&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;例&amp;#039;&amp;#039;&amp;#039;: &amp;lt;math&amp;gt;a=5, b=7, C=60^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解：&amp;lt;math&amp;gt;c^2 = 5^2 + 7^2 - 2 \times 5 \times 7 \times \cos 60^\circ = 39 \implies c \approx 6.24&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\sin A = \dfrac{5 \sin 60^\circ}{6.24} \approx 0.693 \implies A \approx 44^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;B = 180^\circ - 60^\circ - 44^\circ = 76^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 已知三边（SSS） ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;步骤&amp;#039;&amp;#039;&amp;#039;:&lt;br /&gt;
+# 用余弦定理求最大角&lt;br /&gt;
+# 用正弦定理求另一角&lt;br /&gt;
+# 求第三角&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;例&amp;#039;&amp;#039;&amp;#039;: &amp;lt;math&amp;gt;a=3, b=4, c=5&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解：&amp;lt;math&amp;gt;\cos C = \dfrac{3^2+4^2-5^2}{2 \times 3 \times 4} = 0 \implies C=90^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\sin A = \dfrac{3 \sin 90^\circ}{5} = 0.6 \implies A \approx 36.87^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;B \approx 53.13^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 已知两边及一对角（SSA） ===&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;例&amp;#039;&amp;#039;&amp;#039;: &amp;lt;math&amp;gt;a = \sqrt{2}, b = 2, A = 30^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解：&amp;lt;math&amp;gt;b \sin A = 2 \times 0.5 = 1&amp;lt;/math&amp;gt;, ∵ &amp;lt;math&amp;gt;1 &amp;lt; \sqrt{2} &amp;lt; 2&amp;lt;/math&amp;gt; ∴ 两解&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\sin B = \dfrac{2 \sin 30^\circ}{\sqrt{2}} = \dfrac{\sqrt{2}}{2} \implies B_1=45^\circ, B_2=135^\circ&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+• &amp;lt;math&amp;gt;B_1=45^\circ&amp;lt;/math&amp;gt; 时: &amp;lt;math&amp;gt;C_1=105^\circ, c_1 \approx 3.86&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+• &amp;lt;math&amp;gt;B_2=135^\circ&amp;lt;/math&amp;gt; 时: &amp;lt;math&amp;gt;C_2=15^\circ, c_2 \approx 1.04&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;例&amp;#039;&amp;#039;&amp;#039;: &amp;lt;math&amp;gt;a=7, b=5, c=8&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\cos C = \dfrac{7^2+5^2-8^2}{2 \times 7 \times 5} = \dfrac{-10}{70} &amp;lt; 0 \implies \text{钝角三角形}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 进阶应用 ==&lt;br /&gt;
+=== 综合例题 ===&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;问题&amp;#039;&amp;#039;&amp;#039;: 已知 &amp;lt;math&amp;gt;a=6, \sin B = \frac{\sqrt{3}}{3}, \cos C = \frac{1}{4}&amp;lt;/math&amp;gt;，求 &amp;lt;math&amp;gt;c&amp;lt;/math&amp;gt; 和面积 &amp;lt;math&amp;gt;S&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;解法&amp;#039;&amp;#039;&amp;#039;:&lt;br /&gt;
+# 由 &amp;lt;math&amp;gt;\sin B = \frac{\sqrt{3}}{3}&amp;lt;/math&amp;gt; 得 &amp;lt;math&amp;gt;\cos B = \pm \frac{\sqrt{6}}{3}&amp;lt;/math&amp;gt;&lt;br /&gt;
+# &amp;lt;math&amp;gt;\sin C = \sqrt{1 - (1/4)^2} = \sqrt{15}/4&amp;lt;/math&amp;gt;&lt;br /&gt;
+# 分情况：&lt;br /&gt;
+## &amp;lt;math&amp;gt;\cos B = \frac{\sqrt{6}}{3}&amp;lt;/math&amp;gt; 时：&amp;lt;math&amp;gt;\cos A = -\cos(B+C) = -(\frac{\sqrt{6}}{3} \cdot \frac{1}{4}) + (\frac{\sqrt{3}}{3} \cdot \frac{\sqrt{15}}{4}) = \frac{ -\sqrt{6} + 3\sqrt{5} }{12}&amp;lt;/math&amp;gt;&lt;br /&gt;
+## &amp;lt;math&amp;gt;\cos B = -\frac{\sqrt{6}}{3}&amp;lt;/math&amp;gt; 时：&amp;lt;math&amp;gt;\cos A = -(-\frac{\sqrt{6}}{3} \cdot \frac{1}{4}) + (\frac{\sqrt{3}}{3} \cdot \frac{\sqrt{15}}{4}) = \frac{ \sqrt{6} + 3\sqrt{5} }{12}&amp;lt;/math&amp;gt;&lt;br /&gt;
+# 两种情形 &amp;lt;math&amp;gt;\cos A &amp;gt; 0&amp;lt;/math&amp;gt; → &amp;#039;&amp;#039;&amp;#039;两解&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+# 分别用 &amp;lt;math&amp;gt;c = a \dfrac{\sin C}{\sin A}&amp;lt;/math&amp;gt; 和 &amp;lt;math&amp;gt;S = \frac{1}{2} ac \sin B&amp;lt;/math&amp;gt; 计算&lt;br /&gt;
+&lt;br /&gt;
+=== 常用三角恒等式 ===&lt;br /&gt;
+* 内角和恒等：&amp;lt;math&amp;gt;\tan A + \tan B + \tan C = \tan A \tan B \tan C&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 边角互化：&amp;lt;math&amp;gt;a + b = 2R (\sin A + \sin B)&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 和差公式：&amp;lt;math&amp;gt;\sin(A \pm B) = \sin A \cos B \pm \cos A \sin B&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 二倍角：&amp;lt;math&amp;gt;\cos 2A = 1 - 2\sin^2 A = 2\cos^2 A - 1&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 典型错误 ===&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;SSA多解陷阱&amp;#039;&amp;#039;&amp;#039;：当 &amp;lt;math&amp;gt;\angle A &amp;lt; 90^\circ&amp;lt;/math&amp;gt; 且 &amp;lt;math&amp;gt;b \sin A &amp;lt; a &amp;lt; b&amp;lt;/math&amp;gt; 时必有两解&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;钝角判断错误&amp;#039;&amp;#039;&amp;#039;：当 &amp;lt;math&amp;gt;\cos \theta &amp;lt; 0&amp;lt;/math&amp;gt; 时角为钝角（非锐角）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;计算器模式&amp;#039;&amp;#039;&amp;#039;：确保设置为角度制（DEG）而非弧度制（RAD）&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;海伦公式验证&amp;#039;&amp;#039;&amp;#039;：使用前需满足三角不等式 &amp;lt;math&amp;gt;a+b&amp;gt;c&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+[[分类:三角函数]]&lt;/div&gt;</description>
+			<pubDate>Tue, 15 Jul 2025 08:57:17 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2</comments>
+		</item>
+		<item>
+			<title>万有引力</title>
+			<link>https://classnote.top/note/%E4%B8%87%E6%9C%89%E5%BC%95%E5%8A%9B</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E4%B8%87%E6%9C%89%E5%BC%95%E5%8A%9B</guid>
+			<description>&lt;p&gt;MM 喵了个：​标准化&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;万有引力定律是艾萨克·牛顿在 1687 年于《自然哲学的数学原理》上发表的物理学定律。该定律描述了自然界中任何两个物体间都存在的相互吸引的力。&lt;br /&gt;
+&lt;br /&gt;
+== 表达式 ==&lt;br /&gt;
+&amp;lt;math&amp;gt;F = G \frac{m_1 m_2}{r^2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+其中：&lt;br /&gt;
+* &amp;lt;math&amp;gt;F&amp;lt;/math&amp;gt; 是两个物体之间的引力（单位：牛顿，&amp;lt;math&amp;gt;\mathrm{N}&amp;lt;/math&amp;gt;）&lt;br /&gt;
+* &amp;lt;math&amp;gt;m_1&amp;lt;/math&amp;gt; 和 &amp;lt;math&amp;gt;m_2&amp;lt;/math&amp;gt; 分别是两个物体的质量（单位：千克，&amp;lt;math&amp;gt;\mathrm{kg}&amp;lt;/math&amp;gt;）&lt;br /&gt;
+* &amp;lt;math&amp;gt;r&amp;lt;/math&amp;gt; 是两个物体质心之间的距离（单位：米，&amp;lt;math&amp;gt;\mathrm{m}&amp;lt;/math&amp;gt;）&lt;br /&gt;
+* &amp;lt;math&amp;gt;G&amp;lt;/math&amp;gt; 是引力常量，其值约为 &amp;lt;math&amp;gt;6.67430 \times 10^{-11} \, \text{m}^3 \, \text{kg}^{-1} \, \text{s}^{-2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 理解 ==&lt;br /&gt;
+万有引力具有以下特点：&lt;br /&gt;
+&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;普遍性&amp;#039;&amp;#039;&amp;#039;：任何有质量的物体之间都存在万有引力&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;相互性&amp;#039;&amp;#039;&amp;#039;：两个物体之间的引力是相互作用力，遵循牛顿第三定律&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;平方反比关系&amp;#039;&amp;#039;&amp;#039;：引力大小与距离的平方成反比&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;质量乘积效应&amp;#039;&amp;#039;&amp;#039;：引力大小与物体质量的乘积成正比&lt;br /&gt;
+&lt;br /&gt;
+== 适用条件 ==&lt;br /&gt;
+该定律在以下情况适用：&lt;br /&gt;
+&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;质点模型&amp;#039;&amp;#039;&amp;#039;：当物体的尺寸远小于它们之间的距离时&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;均匀球体&amp;#039;&amp;#039;&amp;#039;：对于质量分布均匀的球体，可以将其视为质量集中于球心的质点&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;弱引力场&amp;#039;&amp;#039;&amp;#039;：在引力场强度较弱的情况下（如地球附近）&lt;br /&gt;
+&lt;br /&gt;
+== 与现代理论的关系 ==&lt;br /&gt;
+虽然万有引力定律在日常生活和大多数天文现象中非常成功，但在以下情况需要爱因斯坦的广义相对论来更准确地描述引力：&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;极强引力场&amp;#039;&amp;#039;&amp;#039;（如黑洞附近）&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;高速运动物体&amp;#039;&amp;#039;&amp;#039;（接近光速）&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;宇宙大尺度结构&amp;#039;&amp;#039;&amp;#039;（如宇宙膨胀）&lt;br /&gt;
+&lt;br /&gt;
+{| class=&amp;quot;wikitable&amp;quot;&lt;br /&gt;
+|-&lt;br /&gt;
+! 理论对比 !! 万有引力定律 !! 广义相对论&lt;br /&gt;
+|-&lt;br /&gt;
+| 提出时间 || 1687 年 || 1915 年&lt;br /&gt;
+|-&lt;br /&gt;
+| 适用范围 || 弱引力场，低速运动 || 所有引力场，所有速度&lt;br /&gt;
+|-&lt;br /&gt;
+| 数学基础 || 微积分 || 张量分析，黎曼几何&lt;br /&gt;
+|-&lt;br /&gt;
+| 引力本质 || 超距作用的力 || 时空弯曲的表现&lt;br /&gt;
+|}&lt;br /&gt;
+&lt;br /&gt;
+== 推导公式 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 重力加速度公式 ===&lt;br /&gt;
+在地球表面附近，质量为&amp;lt;math&amp;gt;m&amp;lt;/math&amp;gt;的物体受到的重力为：&lt;br /&gt;
+&amp;lt;math&amp;gt;F = mg&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+根据万有引力定律，该力可表示为：&lt;br /&gt;
+&amp;lt;math&amp;gt;F = G \frac{M_{\text{地球}} m}{R_{\text{地球}}^2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+联立两式可得重力加速度公式：&lt;br /&gt;
+&amp;lt;math&amp;gt;g = G \frac{M_{\text{地球}}}{R_{\text{地球}}^2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+其中：&lt;br /&gt;
+* &amp;lt;math&amp;gt;g \approx 9.8 \, \text{m/s}^2&amp;lt;/math&amp;gt;（地球表面重力加速度）&lt;br /&gt;
+* &amp;lt;math&amp;gt;M_{\text{地球}} \approx 5.972 \times 10^{24} \, \text{kg}&amp;lt;/math&amp;gt;（地球质量）&lt;br /&gt;
+* &amp;lt;math&amp;gt;R_{\text{地球}} \approx 6,371 \, \text{km}&amp;lt;/math&amp;gt;（地球平均半径）&lt;br /&gt;
+&lt;br /&gt;
+=== 天体环绕速度 ===&lt;br /&gt;
+对于质量为&amp;lt;math&amp;gt;m&amp;lt;/math&amp;gt;的卫星绕质量为&amp;lt;math&amp;gt;M&amp;lt;/math&amp;gt;的行星做匀速圆周运动，引力提供向心力：&lt;br /&gt;
+&amp;lt;math&amp;gt;G \frac{M m}{r^2} = m \frac{v^2}{r}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解得环绕速度公式：&lt;br /&gt;
+&amp;lt;math&amp;gt;v = \sqrt{\frac{GM}{r}}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+其中：&lt;br /&gt;
+* &amp;lt;math&amp;gt;v&amp;lt;/math&amp;gt; 为卫星的线速度&lt;br /&gt;
+* &amp;lt;math&amp;gt;r&amp;lt;/math&amp;gt; 为轨道半径&lt;br /&gt;
+&lt;br /&gt;
+=== 逃逸速度 ===&lt;br /&gt;
+物体逃离星球引力所需的最小速度，可通过能量守恒推导：&lt;br /&gt;
+&amp;lt;math&amp;gt;\frac{1}{2} m v_{\text{逃逸}}^2 - G \frac{M m}{r} = 0&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+解得逃逸速度公式：&lt;br /&gt;
+&amp;lt;math&amp;gt;v_{\text{逃逸}} = \sqrt{\frac{2GM}{r}}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+例如：&lt;br /&gt;
+* 地球的逃逸速度约为 11.2 km/s&lt;br /&gt;
+* 太阳的逃逸速度约为 617.5 km/s&lt;br /&gt;
+&lt;br /&gt;
+=== 开普勒第三定律 ===&lt;br /&gt;
+对于绕同一中心天体运行的行星，其轨道周期  &amp;lt;math&amp;gt;T&amp;lt;/math&amp;gt;与轨道半长轴 &amp;lt;math&amp;gt;a&amp;lt;/math&amp;gt; 的关系：&lt;br /&gt;
+&amp;lt;math&amp;gt;T^2 = \frac{4\pi^2}{GM} a^3&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+&amp;lt;math&amp;gt;\frac{a^3}{T^2}=k&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+其中：&lt;br /&gt;
+* &amp;lt;math&amp;gt;M&amp;lt;/math&amp;gt;为中心天体质量&lt;br /&gt;
+* 该定律表明&amp;lt;math&amp;gt;\frac{a^3}{T^2}&amp;lt;/math&amp;gt;为常数&lt;br /&gt;
+&lt;br /&gt;
+=== 引力势能 ===&lt;br /&gt;
+两物体间的引力势能公式：&lt;br /&gt;
+&amp;lt;math&amp;gt;U = - G \frac{m_1 m_2}{r}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+其中：&lt;br /&gt;
+* 势能零点取在无穷远处&lt;br /&gt;
+* 负号表示引力为吸引力&lt;br /&gt;
+&lt;br /&gt;
+=== 重力场强度 ===&lt;br /&gt;
+某点的重力场强度定义为单位质量所受的引力：&lt;br /&gt;
+&amp;lt;math&amp;gt;g = G \frac{M}{r^2}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+方向指向质量中心&lt;br /&gt;
+&lt;br /&gt;
+== 实际应用 ==&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;天体质量测算&amp;#039;&amp;#039;&amp;#039;：通过卫星运动参数计算行星质量&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;卫星轨道设计&amp;#039;&amp;#039;&amp;#039;：确定人造卫星的环绕速度和高度&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;行星运动预测&amp;#039;&amp;#039;&amp;#039;：计算行星、彗星等天体的运行轨迹&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;重力探矿&amp;#039;&amp;#039;&amp;#039;：通过测量重力异常发现地下矿体&lt;br /&gt;
+# &amp;#039;&amp;#039;&amp;#039;宇宙航行&amp;#039;&amp;#039;&amp;#039;：规划航天器的轨道和变轨策略&lt;br /&gt;
+&lt;br /&gt;
+[[分类:力学]]&lt;/div&gt;</description>
+			<pubDate>Fri, 11 Jul 2025 05:53:04 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E4%B8%87%E6%9C%89%E5%BC%95%E5%8A%9B</comments>
+		</item>
+		<item>
+			<title>立体几何</title>
+			<link>https://classnote.top/note/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95</guid>
+			<description>&lt;p&gt;MM 喵了个：​去除无意义分类&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;== 基本概念 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 空间几何体 ===&lt;br /&gt;
+由点、线、面构成的空间图形叫做&amp;#039;&amp;#039;&amp;#039;空间几何体&amp;#039;&amp;#039;&amp;#039;，常见类型包括：&lt;br /&gt;
+* 多面体：由若干个平面多边形围成的几何体（如棱柱、棱锥、棱台）&lt;br /&gt;
+* 旋转体：由平面图形绕某条直线旋转而成的几何体（如圆柱、圆锥、圆台、球）&lt;br /&gt;
+&lt;br /&gt;
+== 多面体 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 棱柱 ===&lt;br /&gt;
+有两个面互相平行，其余各面都是四边形，且每相邻两个四边形的公共边都互相平行，由这些面围成的多面体叫做&amp;#039;&amp;#039;&amp;#039;棱柱&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+概念：&lt;br /&gt;
+* 互相平行的两个面叫做棱柱的&amp;#039;&amp;#039;&amp;#039;底面&amp;#039;&amp;#039;&amp;#039;（上底、下底）；&lt;br /&gt;
+* 其余各面叫做棱柱的&amp;#039;&amp;#039;&amp;#039;侧面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 相邻侧面的公共边叫做棱柱的&amp;#039;&amp;#039;&amp;#039;侧棱&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 侧面与底面的公共顶点叫做棱柱的&amp;#039;&amp;#039;&amp;#039;顶点&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+分类：&lt;br /&gt;
+* 按底面边数：三棱柱、四棱柱、五棱柱等；&lt;br /&gt;
+* 按侧棱与底面关系：&lt;br /&gt;
+** 直棱柱：侧棱垂直于底面（如正方体、长方体）；&lt;br /&gt;
+** 斜棱柱：侧棱不垂直于底面。&lt;br /&gt;
+性质：&lt;br /&gt;
+* 底面互相平行且全等；&lt;br /&gt;
+* 侧棱互相平行且相等；&lt;br /&gt;
+* 侧面都是平行四边形（直棱柱的侧面是矩形）；&lt;br /&gt;
+&lt;br /&gt;
+=== 棱锥 ===&lt;br /&gt;
+有一个面是多边形，其余各面都是有一个公共顶点的三角形，由这些面围成的多面体叫做&amp;#039;&amp;#039;&amp;#039;棱锥&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+概念：&lt;br /&gt;
+* 多边形面叫做棱锥的&amp;#039;&amp;#039;&amp;#039;底面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 其余各面叫做棱锥的&amp;#039;&amp;#039;&amp;#039;侧面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 各侧面的公共顶点叫做棱锥的&amp;#039;&amp;#039;&amp;#039;顶点&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 顶点到底面的距离叫做棱锥的&amp;#039;&amp;#039;&amp;#039;高&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+分类：按底面边数分为三棱锥（四面体）、四棱锥、五棱锥等。&lt;br /&gt;
+&lt;br /&gt;
+性质：&lt;br /&gt;
+* 底面是多边形；&lt;br /&gt;
+* 侧面是有公共顶点的三角形。&lt;br /&gt;
+&lt;br /&gt;
+=== 棱台 ===&lt;br /&gt;
+用一个平行于棱锥底面的平面去截棱锥，底面与截面之间的部分叫做&amp;#039;&amp;#039;&amp;#039;棱台&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+相关概念：&lt;br /&gt;
+* 原棱锥的底面和截面叫做棱台的&amp;#039;&amp;#039;&amp;#039;下底&amp;#039;&amp;#039;&amp;#039;和&amp;#039;&amp;#039;&amp;#039;上底&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 其余各面叫做棱台的&amp;#039;&amp;#039;&amp;#039;侧面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 相邻侧面的公共边叫做棱台的&amp;#039;&amp;#039;&amp;#039;侧棱&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+分类：按底面边数分为三棱台、四棱台、五棱台等。&lt;br /&gt;
+&lt;br /&gt;
+性质：&lt;br /&gt;
+* 上下底面互相平行且相似；&lt;br /&gt;
+* 侧棱延长后交于一点。&lt;br /&gt;
+&lt;br /&gt;
+== 旋转体 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 圆柱 ===&lt;br /&gt;
+以矩形的一边所在直线为旋转轴，其余三边旋转形成的面所围成的旋转体叫做&amp;#039;&amp;#039;&amp;#039;圆柱&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+概念：&lt;br /&gt;
+* 旋转轴叫做圆柱的&amp;#039;&amp;#039;&amp;#039;轴&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 垂直于轴的边旋转而成的圆面叫做圆柱的&amp;#039;&amp;#039;&amp;#039;底面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 平行于轴的边旋转而成的曲面叫做圆柱的&amp;#039;&amp;#039;&amp;#039;侧面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 无论旋转到什么位置，平行于轴的边都叫做圆柱的&amp;#039;&amp;#039;&amp;#039;母线&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+性质：&lt;br /&gt;
+* 两个底面是全等的圆，且互相平行；&lt;br /&gt;
+* 母线互相平行且相等，长度等于圆柱的高；&lt;br /&gt;
+* 轴截面（过轴的截面）是矩形。&lt;br /&gt;
+&lt;br /&gt;
+=== 圆锥 ===&lt;br /&gt;
+以直角三角形的一条直角边所在直线为旋转轴，其余两边旋转形成的面所围成的旋转体叫做&amp;#039;&amp;#039;&amp;#039;圆锥&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+概念：&lt;br /&gt;
+* 旋转轴叫做圆锥的&amp;#039;&amp;#039;&amp;#039;轴&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 垂直于轴的边旋转而成的圆面叫做圆锥的&amp;#039;&amp;#039;&amp;#039;底面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 斜边旋转而成的曲面叫做圆锥的&amp;#039;&amp;#039;&amp;#039;侧面&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 无论旋转到什么位置，斜边都叫做圆锥的&amp;#039;&amp;#039;&amp;#039;母线&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+性质：&lt;br /&gt;
+* 底面是圆；&lt;br /&gt;
+* 母线交于顶点，长度相等；&lt;br /&gt;
+* 轴截面是等腰三角形。&lt;br /&gt;
+&lt;br /&gt;
+=== 球 ===&lt;br /&gt;
+以半圆的直径所在直线为旋转轴，半圆面旋转一周形成的旋转体叫做&amp;#039;&amp;#039;&amp;#039;球体&amp;#039;&amp;#039;&amp;#039;，简称&amp;#039;&amp;#039;&amp;#039;球&amp;#039;&amp;#039;&amp;#039;。&lt;br /&gt;
+&lt;br /&gt;
+概念：&lt;br /&gt;
+* 半圆的圆心叫做球的&amp;#039;&amp;#039;&amp;#039;球心&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 连接球心和球面上任意一点的线段叫做球的&amp;#039;&amp;#039;&amp;#039;半径&amp;#039;&amp;#039;&amp;#039;；&lt;br /&gt;
+* 连接球面上两点且经过球心的线段叫做球的&amp;#039;&amp;#039;&amp;#039;直径&amp;#039;&amp;#039;&amp;#039;&lt;br /&gt;
+&lt;br /&gt;
+性质：&lt;br /&gt;
+* 球面上任意一点到球心的距离都等于半径&lt;br /&gt;
+* 用平面截球，截面是圆（过球心的截面是大圆，否则是小圆）&lt;br /&gt;
+&lt;br /&gt;
+== 空间几何体的表面积与体积 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 表面积公式 ===&lt;br /&gt;
+{| class=&amp;quot;wikitable&amp;quot;&lt;br /&gt;
+|+ 常见立体图形表面积公式&lt;br /&gt;
+|-&lt;br /&gt;
+! 图形名称 !! 表面积公式 !! 符号说明&lt;br /&gt;
+|-&lt;br /&gt;
+| 正方体 || &amp;lt;math&amp;gt;S = 6a^2&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;a&amp;lt;/math&amp;gt; 为正方体棱长&lt;br /&gt;
+|-&lt;br /&gt;
+| 长方体 || &amp;lt;math&amp;gt;S = 2(ab + bc + ac)&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;a, b, c&amp;lt;/math&amp;gt; 分别为长方体的长、宽、高&lt;br /&gt;
+|-&lt;br /&gt;
+| 球体 || &amp;lt;math&amp;gt;S = 4\pi R^2&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;R&amp;lt;/math&amp;gt; 为球的半径&lt;br /&gt;
+|-&lt;br /&gt;
+| 圆柱体 || &amp;lt;math&amp;gt;S = 2\pi r^2 + 2\pi rh&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;r&amp;lt;/math&amp;gt; 为底面半径，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|-&lt;br /&gt;
+| 圆锥体 || &amp;lt;math&amp;gt;S = \pi r^2 + \pi rl&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;r&amp;lt;/math&amp;gt; 为底面半径，&amp;lt;math&amp;gt;l&amp;lt;/math&amp;gt; 为母线长（&amp;lt;math&amp;gt;l = \sqrt{r^2 + h^2}&amp;lt;/math&amp;gt;）&lt;br /&gt;
+|-&lt;br /&gt;
+| 正三棱锥 || &amp;lt;math&amp;gt;S = S_{\text{底}} + 3 \times \frac{1}{2} a h&amp;#039;&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;a&amp;lt;/math&amp;gt; 为底面边长，&amp;lt;math&amp;gt;h&amp;#039;&amp;lt;/math&amp;gt; 为斜高&lt;br /&gt;
+|-&lt;br /&gt;
+| 正四棱锥 || &amp;lt;math&amp;gt;S = a^2 + 2a \sqrt{h^2 + \left(\frac{a}{2}\right)^2}&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;a&amp;lt;/math&amp;gt; 为底面边长，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|-&lt;br /&gt;
+| 棱柱 || &amp;lt;math&amp;gt;S = 2S_{\text{底}} + S_{\text{侧}}&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;S_{\text{底}}&amp;lt;/math&amp;gt; 为底面积，&amp;lt;math&amp;gt;S_{\text{侧}}&amp;lt;/math&amp;gt; 为侧面积&lt;br /&gt;
+|-&lt;br /&gt;
+| 棱台 || &amp;lt;math&amp;gt;S = S_{\text{上}} + S_{\text{下}} + S_{\text{侧}}&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;S_{\text{上}}, S_{\text{下}}&amp;lt;/math&amp;gt; 为上下底面积，&amp;lt;math&amp;gt;S_{\text{侧}}&amp;lt;/math&amp;gt; 为侧面积&lt;br /&gt;
+|}&lt;br /&gt;
+&lt;br /&gt;
+=== 体积公式 ===&lt;br /&gt;
+{| class=&amp;quot;wikitable&amp;quot;&lt;br /&gt;
+|+ 常见立体图形体积公式&lt;br /&gt;
+|-&lt;br /&gt;
+! 图形名称 !! 体积公式 !! 符号说明&lt;br /&gt;
+|-&lt;br /&gt;
+| 正方体 || &amp;lt;math&amp;gt;V = a^3&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;a&amp;lt;/math&amp;gt; 为正方体棱长&lt;br /&gt;
+|-&lt;br /&gt;
+| 长方体 || &amp;lt;math&amp;gt;V = abc&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;a, b, c&amp;lt;/math&amp;gt; 分别为长方体的长、宽、高&lt;br /&gt;
+|-&lt;br /&gt;
+| 球体 || &amp;lt;math&amp;gt;V = \frac{4}{3}\pi R^3&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;R&amp;lt;/math&amp;gt; 为球的半径&lt;br /&gt;
+|-&lt;br /&gt;
+| 圆柱体 || &amp;lt;math&amp;gt;V = \pi r^2 h&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;r&amp;lt;/math&amp;gt; 为底面半径，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|-&lt;br /&gt;
+| 圆锥体 || &amp;lt;math&amp;gt;V = \frac{1}{3}\pi r^2 h&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;r&amp;lt;/math&amp;gt; 为底面半径，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|-&lt;br /&gt;
+| 棱锥体 || &amp;lt;math&amp;gt;V = \frac{1}{3} S_{\text{底}} h&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;S_{\text{底}}&amp;lt;/math&amp;gt; 为底面积，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|-&lt;br /&gt;
+| 棱柱体 || &amp;lt;math&amp;gt;V = S_{\text{底}} h&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;S_{\text{底}}&amp;lt;/math&amp;gt; 为底面积，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|-&lt;br /&gt;
+| 棱台 || &amp;lt;math&amp;gt;V = \frac{1}{3}h(S_{\text{上}} + S_{\text{下}} + \sqrt{S_{\text{上}}S_{\text{下}}})&amp;lt;/math&amp;gt; || &amp;lt;math&amp;gt;S_{\text{上}}, S_{\text{下}}&amp;lt;/math&amp;gt; 为上下底面积，&amp;lt;math&amp;gt;h&amp;lt;/math&amp;gt; 为高&lt;br /&gt;
+|}&lt;br /&gt;
+== 空间点、直线、平面的位置关系 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 平面的基本性质 ===&lt;br /&gt;
+# 如果一条直线上的两点在一个平面内，那么这条直线在此平面内（&amp;lt;math&amp;gt;A \in l, B \in l, A \in \alpha, B \in \alpha \Rightarrow l \subset \alpha&amp;lt;/math&amp;gt;）；&lt;br /&gt;
+&lt;br /&gt;
+# 过不在一条直线上的三点，有且只有一个平面（不共线三点确定一个平面）；&lt;br /&gt;
+&lt;br /&gt;
+# 如果两个不重合的平面有一个公共点，那么它们有且只有一条过该点的公共直线（&amp;lt;math&amp;gt;P \in \alpha, P \in \beta \Rightarrow \alpha \cap \beta = l, P \in l&amp;lt;/math&amp;gt;）。&lt;br /&gt;
+&lt;br /&gt;
+=== 空间中直线与直线的位置关系 ===&lt;br /&gt;
+共面直线：&lt;br /&gt;
+* 相交直线：在同一平面内，有且只有一个公共点；&lt;br /&gt;
+* 平行直线：在同一平面内，没有公共点；&lt;br /&gt;
+异面直线：不同在任何一个平面内，没有公共点（判定：过平面内一点与平面外一点的直线，与平面内不经过该点的直线是异面直线）。&lt;br /&gt;
+&lt;br /&gt;
+=== 空间中直线与平面的位置关系 ===&lt;br /&gt;
+* 直线在平面内：有无数个公共点（&amp;lt;math&amp;gt;l \subset \alpha&amp;lt;/math&amp;gt;）；&lt;br /&gt;
+* 直线与平面相交：有且只有一个公共点（&amp;lt;math&amp;gt;l \cap \alpha = A&amp;lt;/math&amp;gt;）；&lt;br /&gt;
+* 直线与平面平行：没有公共点（&amp;lt;math&amp;gt;l \parallel \alpha&amp;lt;/math&amp;gt;）。&lt;br /&gt;
+&lt;br /&gt;
+=== 空间中平面与平面的位置关系 ===&lt;br /&gt;
+* 两个平面平行：没有公共点（&amp;lt;math&amp;gt;\alpha \parallel \beta&amp;lt;/math&amp;gt;）；&lt;br /&gt;
+* 两个平面相交：有一条公共直线（&amp;lt;math&amp;gt;\alpha \cap \beta = l&amp;lt;/math&amp;gt;）。&lt;br /&gt;
+&lt;br /&gt;
+[[分类:几何]]&lt;/div&gt;</description>
+			<pubDate>Thu, 10 Jul 2025 17:50:51 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95</comments>
+		</item>
+		<item>
+			<title>向量</title>
+			<link>https://classnote.top/note/%E5%90%91%E9%87%8F</link>
+			<guid isPermaLink="false">https://classnote.top/note/%E5%90%91%E9%87%8F</guid>
+			<description>&lt;p&gt;MM 喵了个：​标准化&lt;/p&gt;
+&lt;hr /&gt;
+&lt;div&gt;既有大小又有方向的量叫做&amp;#039;&amp;#039;&amp;#039;向量&amp;#039;&amp;#039;&amp;#039;（物理中称为矢量），如速度、力等。&lt;br /&gt;
+&lt;br /&gt;
+* 向量的大小叫做向量的&amp;#039;&amp;#039;&amp;#039;模&amp;#039;&amp;#039;&amp;#039;（或长度），记作 &amp;lt;math&amp;gt;|\overrightarrow{a}|&amp;lt;/math&amp;gt; 或 &amp;lt;math&amp;gt;|\boldsymbol{a}|&amp;lt;/math&amp;gt;（粗体）。&lt;br /&gt;
+* 只有大小没有方向的量叫做&amp;#039;&amp;#039;&amp;#039;数量&amp;#039;&amp;#039;&amp;#039;（物理中称为标量），如长度、面积、质量等。&lt;br /&gt;
+=== 特殊向量 ===&lt;br /&gt;
+&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;零向量&amp;#039;&amp;#039;&amp;#039;：长度为0的向量叫做零向量，记作 &amp;lt;math&amp;gt;\overrightarrow{0}&amp;lt;/math&amp;gt; 或 &amp;lt;math&amp;gt;\boldsymbol{0}&amp;lt;/math&amp;gt;（粗体）。&lt;br /&gt;
+** 零向量的方向是任意的。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;单位向量&amp;#039;&amp;#039;&amp;#039;：长度等于1个单位的向量叫做单位向量。&lt;br /&gt;
+** 对于任意非零向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt;，与它同方向的单位向量记作 &amp;lt;math&amp;gt;\overrightarrow{a_0}&amp;lt;/math&amp;gt;，且 &amp;lt;math&amp;gt;\overrightarrow{a_0} = \frac{\overrightarrow{a}}{|\overrightarrow{a}|}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;平行向量（共线向量）&amp;#039;&amp;#039;&amp;#039;：方向相同或相反的非零向量叫做平行向量。&lt;br /&gt;
+** 向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 平行，记作 &amp;lt;math&amp;gt;\overrightarrow{a} \parallel \overrightarrow{b}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+** 规定：零向量与任意向量平行，即 &amp;lt;math&amp;gt;\overrightarrow{0} \parallel \overrightarrow{a}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+* &amp;#039;&amp;#039;&amp;#039;相等向量&amp;#039;&amp;#039;&amp;#039;：长度相等且方向相同的向量叫做相等向量。&lt;br /&gt;
+** 向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 相等，记作 &amp;lt;math&amp;gt;\overrightarrow{a} = \overrightarrow{b}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+** 相等向量一定是平行向量，但平行向量不一定是相等向量。&lt;br /&gt;
+&lt;br /&gt;
+== 向量的表示方法 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 几何表示法 ===&lt;br /&gt;
+&lt;br /&gt;
+用有向线段来表示向量，有向线段的长度表示向量的大小，箭头所指的方向表示向量的方向。&lt;br /&gt;
+&lt;br /&gt;
+以 &amp;lt;math&amp;gt;A&amp;lt;/math&amp;gt; 为起点、&amp;lt;math&amp;gt;B&amp;lt;/math&amp;gt; 为终点的向量记作 &amp;lt;math&amp;gt;\overrightarrow{AB}&amp;lt;/math&amp;gt;，其模记作 &amp;lt;math&amp;gt;|\overrightarrow{AB}|&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+=== 字母表示法 ===&lt;br /&gt;
+&lt;br /&gt;
+用单个小写字母表示，如 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 或 &amp;lt;math&amp;gt;\boldsymbol{a}&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;\boldsymbol{b}&amp;lt;/math&amp;gt;（粗体字母），在此为了便于区分统一使用箭头符号。&lt;br /&gt;
+&lt;br /&gt;
+=== 坐标表示法 ===&lt;br /&gt;
+&lt;br /&gt;
+在平面直角坐标系中，设向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 的起点在原点，终点坐标为 &amp;lt;math&amp;gt;(x, y)&amp;lt;/math&amp;gt;，则向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 可以表示为 &amp;lt;math&amp;gt;(x, y)&amp;lt;/math&amp;gt;，其中 &amp;lt;math&amp;gt;x&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;y&amp;lt;/math&amp;gt; 叫做向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 的坐标。&lt;br /&gt;
+&lt;br /&gt;
+* 向量的模：若 &amp;lt;math&amp;gt;\overrightarrow{a} = (x, y)&amp;lt;/math&amp;gt;，则 &amp;lt;math&amp;gt;|\overrightarrow{a}| = \sqrt{x^2 + y^2}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+* 零向量的坐标为 &amp;lt;math&amp;gt;(0, 0)&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+== 向量的运算 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 向量的加法 ===&lt;br /&gt;
+&lt;br /&gt;
+求两个向量和的运算叫做向量的加法。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;三角形法则&amp;#039;&amp;#039;&amp;#039;：已知非零向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt;，在平面内任取一点 &amp;lt;math&amp;gt;A&amp;lt;/math&amp;gt;，作 &amp;lt;math&amp;gt;\overrightarrow{AB} = \overrightarrow{a}&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{BC} = \overrightarrow{b}&amp;lt;/math&amp;gt;，则向量 &amp;lt;math&amp;gt;\overrightarrow{AC}&amp;lt;/math&amp;gt; 叫做 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 的和，记作 &amp;lt;math&amp;gt;\overrightarrow{a} + \overrightarrow{b}&amp;lt;/math&amp;gt;，即 &amp;lt;math&amp;gt;\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;平行四边形法则&amp;#039;&amp;#039;&amp;#039;：已知非零向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt;，在平面内任取一点 &amp;lt;math&amp;gt;O&amp;lt;/math&amp;gt;，作 &amp;lt;math&amp;gt;\overrightarrow{OA} = \overrightarrow{a}&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{OB} = \overrightarrow{b}&amp;lt;/math&amp;gt;，以 &amp;lt;math&amp;gt;OA&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;OB&amp;lt;/math&amp;gt; 为邻边作平行四边形 &amp;lt;math&amp;gt;OACB&amp;lt;/math&amp;gt;，则向量 &amp;lt;math&amp;gt;\overrightarrow{OC}&amp;lt;/math&amp;gt; 叫做 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 的和，即 &amp;lt;math&amp;gt;\overrightarrow{OC} = \overrightarrow{a} + \overrightarrow{b}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;坐标运算&amp;#039;&amp;#039;&amp;#039;：若 &amp;lt;math&amp;gt;\overrightarrow{a} = (x_1, y_1)&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{b} = (x_2, y_2)&amp;lt;/math&amp;gt;，则 &amp;lt;math&amp;gt;\overrightarrow{a} + \overrightarrow{b} = (x_1 + x_2, y_1 + y_2)&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;运算律&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+* 交换律：&amp;lt;math&amp;gt;\overrightarrow{a} + \overrightarrow{b} = \overrightarrow{b} + \overrightarrow{a}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 结合律：&amp;lt;math&amp;gt;(\overrightarrow{a} + \overrightarrow{b}) + \overrightarrow{c} = \overrightarrow{a} + (\overrightarrow{b} + \overrightarrow{c})&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 向量的减法 ===&lt;br /&gt;
+&lt;br /&gt;
+求两个向量差的运算叫做向量的减法。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;几何意义&amp;#039;&amp;#039;&amp;#039;：已知非零向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt;，在平面内任取一点 &amp;lt;math&amp;gt;O&amp;lt;/math&amp;gt;，作 &amp;lt;math&amp;gt;\overrightarrow{OA} = \overrightarrow{a}&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{OB} = \overrightarrow{b}&amp;lt;/math&amp;gt;，则向量 &amp;lt;math&amp;gt;\overrightarrow{BA} = \overrightarrow{a} - \overrightarrow{b}&amp;lt;/math&amp;gt;（即从向量 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 的终点指向向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 的终点的向量）。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;坐标运算&amp;#039;&amp;#039;&amp;#039;：若 &amp;lt;math&amp;gt;\overrightarrow{a} = (x_1, y_1)&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{b} = (x_2, y_2)&amp;lt;/math&amp;gt;，则 &amp;lt;math&amp;gt;\overrightarrow{a} - \overrightarrow{b} = (x_1 - x_2, y_1 - y_2)&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+=== 向量的数乘 ===&lt;br /&gt;
+&lt;br /&gt;
+实数 &amp;lt;math&amp;gt;\lambda&amp;lt;/math&amp;gt; 与向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 的积是一个向量，叫做向量的数乘，记作 &amp;lt;math&amp;gt;\lambda \overrightarrow{a}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;规定&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+* 模：&amp;lt;math&amp;gt;|\lambda \overrightarrow{a}| = |\lambda| \cdot |\overrightarrow{a}|&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 方向：当 &amp;lt;math&amp;gt;\lambda &amp;gt; 0&amp;lt;/math&amp;gt; 时，&amp;lt;math&amp;gt;\lambda \overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 方向相同；当 &amp;lt;math&amp;gt;\lambda &amp;lt; 0&amp;lt;/math&amp;gt; 时，&amp;lt;math&amp;gt;\lambda \overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 方向相反；当 &amp;lt;math&amp;gt;\lambda = 0&amp;lt;/math&amp;gt; 时，&amp;lt;math&amp;gt;\lambda \overrightarrow{a} = \overrightarrow{0}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;坐标运算&amp;#039;&amp;#039;&amp;#039;：若 &amp;lt;math&amp;gt;\overrightarrow{a} = (x, y)&amp;lt;/math&amp;gt;，则 &amp;lt;math&amp;gt;\lambda \overrightarrow{a} = (\lambda x, \lambda y)&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;运算律&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+* &amp;lt;math&amp;gt;\lambda (\mu \overrightarrow{a}) = (\lambda \mu) \overrightarrow{a}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;lt;math&amp;gt;(\lambda + \mu) \overrightarrow{a} = \lambda \overrightarrow{a} + \mu \overrightarrow{a}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* &amp;lt;math&amp;gt;\lambda (\overrightarrow{a} + \overrightarrow{b}) = \lambda \overrightarrow{a} + \lambda \overrightarrow{b}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+=== 向量的数量积（点乘） ===&lt;br /&gt;
+&lt;br /&gt;
+已知两个非零向量 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt;、&amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt;，它们的夹角为 &amp;lt;math&amp;gt;\theta&amp;lt;/math&amp;gt;，则数量 &amp;lt;math&amp;gt;|\overrightarrow{a}| |\overrightarrow{b}| \cos\theta&amp;lt;/math&amp;gt; 叫做 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 的数量积（或内积），记作 &amp;lt;math&amp;gt;\overrightarrow{a} \cdot \overrightarrow{b}&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+* 零向量与任一向量的数量积为0，即 &amp;lt;math&amp;gt;\overrightarrow{0} \cdot \overrightarrow{a} = 0&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;几何意义&amp;#039;&amp;#039;&amp;#039;：数量积 &amp;lt;math&amp;gt;\overrightarrow{a} \cdot \overrightarrow{b}&amp;lt;/math&amp;gt; 等于 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 的长度 &amp;lt;math&amp;gt;|\overrightarrow{a}|&amp;lt;/math&amp;gt; 与 &amp;lt;math&amp;gt;\overrightarrow{b}&amp;lt;/math&amp;gt; 在 &amp;lt;math&amp;gt;\overrightarrow{a}&amp;lt;/math&amp;gt; 方向上的投影 &amp;lt;math&amp;gt;|\overrightarrow{b}| \cos\theta&amp;lt;/math&amp;gt; 的乘积。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;坐标运算&amp;#039;&amp;#039;&amp;#039;：若 &amp;lt;math&amp;gt;\overrightarrow{a} = (x_1, y_1)&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{b} = (x_2, y_2)&amp;lt;/math&amp;gt;，则 &amp;lt;math&amp;gt;\overrightarrow{a} \cdot \overrightarrow{b} = x_1 x_2 + y_1 y_2&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+&amp;#039;&amp;#039;&amp;#039;运算律&amp;#039;&amp;#039;&amp;#039;：&lt;br /&gt;
+* 交换律：&amp;lt;math&amp;gt;\overrightarrow{a} \cdot \overrightarrow{b} = \overrightarrow{b} \cdot \overrightarrow{a}&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 数乘结合律：&amp;lt;math&amp;gt;(\lambda \overrightarrow{a}) \cdot \overrightarrow{b} = \lambda (\overrightarrow{a} \cdot \overrightarrow{b}) = \overrightarrow{a} \cdot (\lambda \overrightarrow{b})&amp;lt;/math&amp;gt;&lt;br /&gt;
+* 分配律：&amp;lt;math&amp;gt;\overrightarrow{a} \cdot (\overrightarrow{b} + \overrightarrow{c}) = \overrightarrow{a} \cdot \overrightarrow{b} + \overrightarrow{a} \cdot \overrightarrow{c}&amp;lt;/math&amp;gt;&lt;br /&gt;
+&lt;br /&gt;
+== 向量平行与垂直的条件 ==&lt;br /&gt;
+&lt;br /&gt;
+=== 平行条件 ===&lt;br /&gt;
+&lt;br /&gt;
+设 &amp;lt;math&amp;gt;\overrightarrow{a} = (x_1, y_1)&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{b} = (x_2, y_2)&amp;lt;/math&amp;gt;（&amp;lt;math&amp;gt;\overrightarrow{b} \neq \overrightarrow{0}&amp;lt;/math&amp;gt;），则 &amp;lt;math&amp;gt;\overrightarrow{a} \parallel \overrightarrow{b}&amp;lt;/math&amp;gt; 的充要条件是 &amp;lt;math&amp;gt;x_1 y_2 - x_2 y_1 = 0&amp;lt;/math&amp;gt;（即存在实数 &amp;lt;math&amp;gt;\lambda&amp;lt;/math&amp;gt;，使得 &amp;lt;math&amp;gt;\overrightarrow{a} = \lambda \overrightarrow{b}&amp;lt;/math&amp;gt;）。&lt;br /&gt;
+=== 垂直条件 ===&lt;br /&gt;
+&lt;br /&gt;
+设 &amp;lt;math&amp;gt;\overrightarrow{a} = (x_1, y_1)&amp;lt;/math&amp;gt;，&amp;lt;math&amp;gt;\overrightarrow{b} = (x_2, y_2)&amp;lt;/math&amp;gt; 为非零向量，则 &amp;lt;math&amp;gt;\overrightarrow{a} \perp \overrightarrow{b}&amp;lt;/math&amp;gt; 的充要条件是 &amp;lt;math&amp;gt;\overrightarrow{a} \cdot \overrightarrow{b} = 0&amp;lt;/math&amp;gt;，即 &amp;lt;math&amp;gt;x_1 x_2 + y_1 y_2 = 0&amp;lt;/math&amp;gt;。&lt;br /&gt;
+&lt;br /&gt;
+[[分类:解析几何]]&lt;/div&gt;</description>
+			<pubDate>Thu, 10 Jul 2025 16:46:22 GMT</pubDate>
+			<dc:creator>MM 喵了个</dc:creator>
+			<comments>https://classnote.top/note/%E8%AE%A8%E8%AE%BA:%E5%90%91%E9%87%8F</comments>
+		</item>
+</channel></rss>
